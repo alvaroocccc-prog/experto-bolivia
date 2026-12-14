@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de interés simple y compuesto con tabla | CalcuFácil</title>
+<meta name="description" content="Calcula interés simple y compuesto: capital, tasa anual, plazo en meses o años y capitalización. Muestra interés ganado, monto final y tabla.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-interes-simple-y-compuesto.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_BO">
+<meta property="og:site_name" content="CalcuFácil">
+<meta property="og:title" content="Calculadora de interés simple y compuesto con tabla | CalcuFácil"><meta property="og:description" content="Calcula interés simple y compuesto: capital, tasa anual, plazo en meses o años y capitalización. Muestra interés ganado, monto final y tabla."><meta property="og:url" content="https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-interes-simple-y-compuesto.html">
+<meta name="theme-color" content="#ff5e3a">
+<meta name="sitio" content="calculadoras">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/red.css">
+<style>:root{--c1:#ff5e3a;--c2:#ffb400;--c3:#ff2d87}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Calculadora de interés simple y compuesto (con tabla por período)", "description": "Calcula interés simple y compuesto: capital, tasa anual, plazo en meses o años y capitalización. Muestra interés ganado, monto final y tabla.", "inLanguage": "es", "dateModified": "2026-12-14", "datePublished": "2026-12-14", "mainEntityOfPage": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-interes-simple-y-compuesto.html", "publisher": {"@type": "Organization", "name": "CalcuFácil"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CalcuFácil", "item": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/"}, {"@type": "ListItem", "position": 2, "name": "Calculadora de interés simple y compuesto (con tabla por período)", "item": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-interes-simple-y-compuesto.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es la diferencia entre interés simple y compuesto?", "acceptedAnswer": {"@type": "Answer", "text": "En el simple los intereses siempre se calculan sobre el capital inicial. En el compuesto, los intereses ya ganados se suman al capital y también generan intereses, así que con la misma tasa y plazo el compuesto da un monto mayor (salvo en plazos de un solo período, donde coinciden)."}}, {"@type": "Question", "name": "¿Qué significa “capitalización mensual”?", "acceptedAnswer": {"@type": "Answer", "text": "Que cada mes los intereses del mes se suman al saldo. La tasa anual se divide entre 12 y se aplica 12 veces al año sobre un saldo que va creciendo."}}, {"@type": "Question", "name": "¿Qué pasa si el plazo no es múltiplo del período?", "acceptedAnswer": {"@type": "Answer", "text": "Por ejemplo, 18 meses con capitalización anual son 1,5 períodos. La calculadora aplica la fórmula con exponente fraccionario y muestra una última fila parcial. Las entidades financieras pueden tratar esos períodos incompletos de otra manera, por eso el resultado es una estimación."}}, {"@type": "Question", "name": "¿Por qué la tabla no muestra todos los períodos?", "acceptedAnswer": {"@type": "Answer", "text": "La tabla tiene un máximo de 60 filas para que sea legible. Si hay más períodos (por ejemplo, capitalización diaria durante un año), se muestran agrupados cada cierta cantidad de períodos, y la última fila siempre corresponde al final del plazo."}}, {"@type": "Question", "name": "¿Sirve para calcular la cuota de un préstamo?", "acceptedAnswer": {"@type": "Answer", "text": "No. Esta herramienta calcula cuánto crece un capital sin pagos intermedios. La cuota de un crédito depende del sistema de amortización que use la entidad; pídeles el plan de pagos."}}]}</script>
+</head>
+<body data-sitio="calculadoras">
+<script src="../assets/config.js"></script>
+<div id="intro" aria-hidden="true"><div class="logo"><span>🧮</span><span>CalcuFácil</span></div><div class="bar"></div></div>
+<div id="progreso"></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><span class="ico">🧮</span>CalcuFácil</a>
+<button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="menu"><a href="./">Inicio</a><a href="./#temas">Temas</a><a href="acerca.html">Acerca de</a><a href="contacto.html">Contacto</a></nav>
+</div></header>
+<section class="hero chico"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap" style="position:relative">
+<div class="migas"><a href="./">CalcuFácil</a> › Calculadora de interés simple y compuesto con tabla</div><span class="chip">📈 6 min de lectura</span><h1>Calculadora de interés simple y compuesto (con tabla por período)</h1></div></section>
+<div class="wrap layout"><article>
+<p class="meta">Actualizado: 14 de diciembre de 2026</p>
+<p class="lead">Ingresa el capital, la tasa de interés anual y el plazo, elige entre interés simple o compuesto y la calculadora te mostrará cuánto interés se genera, cuál es el monto final y cómo crece el saldo período a período. Sirve para estimar un depósito a plazo, un ahorro o el costo de un préstamo sencillo, y para entender por qué el interés compuesto rinde más.</p>
+
+<div class="tool" id="interes">
+  <div class="tool-row"><label>Capital inicial (Bs) <input type="text" id="cap" inputmode="decimal" value="10000"></label> <label>Tasa de interés anual (%) <input type="text" id="tasa" inputmode="decimal" value="6"></label></div>
+  <div class="tool-row"><label>Plazo <input type="text" id="tiempo" inputmode="decimal" value="2"></label> <label>Unidad <select id="unidad"><option value="anios">años</option><option value="meses">meses</option></select></label></div>
+  <div class="tool-row"><label>Tipo de interés <select id="tipo"><option value="compuesto">Compuesto</option><option value="simple">Simple</option></select></label> <label>Capitalización / período de la tabla <select id="frec"><option value="12">Mensual (12 al año)</option><option value="4">Trimestral (4 al año)</option><option value="2">Semestral (2 al año)</option><option value="1">Anual (1 al año)</option><option value="365">Diaria (365 al año)</option></select></label></div>
+  <button class="btn" type="button" id="calcInt">Calcular</button>
+  <output class="result" id="resInt" aria-live="polite"></output>
+  <div class="table-wrap" id="tablaInt"></div>
+</div>
+
+<div class="callout warn">Los resultados son una <strong>estimación matemática</strong>. Cada banco o cooperativa aplica sus propias condiciones: la forma de calcular los días, el momento en que abona los intereses, tasas que pueden cambiar, comisiones, retenciones o impuestos. Para saber cuánto recibirás o pagarás de verdad, pide a la entidad su simulación o su plan de pagos por escrito.</div>
+
+<h2>Interés simple: la fórmula paso a paso</h2>
+<p>En el interés simple los intereses se calculan siempre sobre el capital inicial. Lo que ganas en un período no genera nuevos intereses.</p>
+<ol class="steps">
+  <li><strong>Pasa la tasa a decimal.</strong> 6% anual → r = 0,06.</li>
+  <li><strong>Expresa el tiempo en años.</strong> 18 meses → t = 18 ÷ 12 = 1,5 años.</li>
+  <li><strong>Calcula el interés.</strong> <em>I = C × r × t</em>.</li>
+  <li><strong>Suma al capital.</strong> <em>Monto final = C + I</em>, que también se escribe <em>C × (1 + r × t)</em>.</li>
+</ol>
+
+<h2>Interés compuesto: la fórmula paso a paso</h2>
+<p>En el interés compuesto, al final de cada período los intereses se suman al capital (se “capitalizan”) y en el período siguiente también producen intereses. Por eso el saldo crece cada vez más rápido.</p>
+<ol class="steps">
+  <li><strong>Calcula la tasa por período.</strong> Divide la tasa anual entre el número de capitalizaciones al año (m). Con 6% anual y capitalización mensual: 0,06 ÷ 12 = 0,005 por mes.</li>
+  <li><strong>Cuenta los períodos.</strong> n = m × t. En 2 años con capitalización mensual hay 12 × 2 = 24 períodos.</li>
+  <li><strong>Aplica la fórmula.</strong> <em>Monto final = C × (1 + r/m)<sup>n</sup></em>.</li>
+  <li><strong>Obtén el interés ganado.</strong> <em>Interés = Monto final − C</em>.</li>
+</ol>
+<p>La calculadora también muestra la <strong>tasa efectiva anual</strong>, (1 + r/m)<sup>m</sup> − 1, que dice cuánto rinde en realidad la tasa nominal cuando se capitaliza varias veces al año. Un 6% capitalizado mensualmente equivale a un 6,17% efectivo anual.</p>
+
+<h2>Ejemplos resueltos</h2>
+<div class="example"><h3>Ejemplo 1: interés simple a 18 meses</h3>
+<p>Capital Bs 10.000, tasa 6% anual, plazo 18 meses. t = 1,5 años. I = 10.000 × 0,06 × 1,5 = <strong>Bs 900</strong>. Monto final = <strong>Bs 10.900</strong>.</p></div>
+
+<div class="example"><h3>Ejemplo 2: el mismo dinero con interés compuesto mensual</h3>
+<p>Capital Bs 10.000, 6% anual capitalizable mensualmente, 2 años. Monto = 10.000 × (1,005)<sup>24</sup> = <strong>Bs 11.271,60</strong>; interés = Bs 1.271,60. Con interés simple, en el mismo plazo, obtendrías 10.000 × 0,06 × 2 = Bs 1.200. La diferencia, Bs 71,60, es el “interés sobre el interés”.</p></div>
+
+<div class="example"><h3>Ejemplo 3: capitalización anual durante 5 años</h3>
+<p>Capital Bs 5.000 al 8% anual, capitalización anual. Año 1: 5.000 × 1,08 = 5.400 (gana 400). Año 2: 5.400 × 1,08 = 5.832 (gana 432). Año 3: 6.298,56. Año 4: 6.802,44. Año 5: <strong>Bs 7.346,64</strong>. Fíjate cómo el interés de cada año (400; 432; 466,56; 503,88; 544,20) es mayor que el del anterior.</p></div>
+
+<div class="callout tip"><strong>Regla del 72:</strong> para estimar en cuántos años se duplica un capital con interés compuesto, divide 72 entre la tasa anual. Al 8%, unos 72 ÷ 8 = 9 años. Es una aproximación que funciona bien con tasas moderadas.</div>
+
+<h2>Errores comunes</h2>
+<ul>
+  <li><strong>No convertir el plazo.</strong> Si la tasa es anual, el tiempo debe ir en años: 6 meses son 0,5 años, no 6.</li>
+  <li><strong>Usar la tasa anual completa en cada mes.</strong> Con capitalización mensual, la tasa de cada mes es la anual dividida entre 12.</li>
+  <li><strong>Confundir tasa nominal y tasa efectiva.</strong> Dos productos con la misma tasa nominal pueden rendir distinto si uno capitaliza más veces al año. Compara tasas efectivas.</li>
+  <li><strong>Creer que un préstamo se paga como esta tabla.</strong> Esta calculadora supone que no hay pagos intermedios. Un crédito con cuotas mensuales sigue un plan de amortización diferente, en el que el saldo baja con cada cuota.</li>
+  <li><strong>Olvidar las condiciones reales.</strong> Comisiones, seguros, impuestos o penalidades por retiro anticipado cambian el resultado final.</li>
+</ul>
+
+<p>¿Quieres saber cuántos días hay exactamente entre la fecha de apertura y la de vencimiento? Usa la <a href="calculadora-de-dias-entre-fechas.html">calculadora de días entre fechas</a>. Para calcular un porcentaje suelto, tienes la <a href="calculadora-de-porcentajes.html">calculadora de porcentajes</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Cuál es la diferencia entre interés simple y compuesto?</summary><p>En el simple los intereses siempre se calculan sobre el capital inicial. En el compuesto, los intereses ya ganados se suman al capital y también generan intereses, así que con la misma tasa y plazo el compuesto da un monto mayor (salvo en plazos de un solo período, donde coinciden).</p></details>
+<details class="faq"><summary>¿Qué significa “capitalización mensual”?</summary><p>Que cada mes los intereses del mes se suman al saldo. La tasa anual se divide entre 12 y se aplica 12 veces al año sobre un saldo que va creciendo.</p></details>
+<details class="faq"><summary>¿Qué pasa si el plazo no es múltiplo del período?</summary><p>Por ejemplo, 18 meses con capitalización anual son 1,5 períodos. La calculadora aplica la fórmula con exponente fraccionario y muestra una última fila parcial. Las entidades financieras pueden tratar esos períodos incompletos de otra manera, por eso el resultado es una estimación.</p></details>
+<details class="faq"><summary>¿Por qué la tabla no muestra todos los períodos?</summary><p>La tabla tiene un máximo de 60 filas para que sea legible. Si hay más períodos (por ejemplo, capitalización diaria durante un año), se muestran agrupados cada cierta cantidad de períodos, y la última fila siempre corresponde al final del plazo.</p></details>
+<details class="faq"><summary>¿Sirve para calcular la cuota de un préstamo?</summary><p>No. Esta herramienta calcula cuánto crece un capital sin pagos intermedios. La cuota de un crédito depende del sistema de amortización que use la entidad; pídeles el plan de pagos.</p></details>
+
+<script>
+(function(){
+  function num(v){
+    var s=String(v).trim().replace(/\s/g,'');
+    if(!s) return NaN;
+    var d=s.indexOf('.')>-1, c=s.indexOf(',')>-1;
+    if(d&&c){ if(s.lastIndexOf(',')>s.lastIndexOf('.')) s=s.replace(/\./g,'').replace(',','.'); else s=s.replace(/,/g,''); }
+    else if(c){ s=(s.split(',').length>2)?s.replace(/,/g,''):s.replace(',','.'); }
+    else if(d&&s.split('.').length>2){ s=s.replace(/\./g,''); }
+    if(!/^[-+]?(\d+\.?\d*|\.\d+)$/.test(s)) return NaN;
+    return parseFloat(s);
+  }
+  function f2(n){ return n.toLocaleString('es-BO',{minimumFractionDigits:2,maximumFractionDigits:2}); }
+  function fp(n){ return n.toLocaleString('es-BO',{maximumFractionDigits:2}); }
+  function $(id){ return document.getElementById(id); }
+  var nombres={'1':'año','2':'semestre','4':'trimestre','12':'mes','365':'día'};
+
+  function saldo(C,r,m,k,tipo){
+    return tipo==='simple' ? C*(1+r*k/m) : C*Math.pow(1+r/m,k);
+  }
+  function calcular(){
+    var C=num($('cap').value), tasa=num($('tasa').value), T=num($('tiempo').value);
+    var unidad=$('unidad').value, tipo=$('tipo').value, m=parseInt($('frec').value,10);
+    var out=$('resInt'), tabla=$('tablaInt');
+    if(isNaN(C)||isNaN(tasa)||isNaN(T)){ out.textContent='Completa capital, tasa y plazo con números válidos (por ejemplo 10000, 6 y 2).'; tabla.innerHTML=''; return; }
+    if(C<=0||tasa<0||T<=0){ out.textContent='El capital y el plazo deben ser mayores que cero y la tasa no puede ser negativa.'; tabla.innerHTML=''; return; }
+    var t = unidad==='meses' ? T/12 : T;
+    if(t>100){ out.textContent='El plazo máximo de esta calculadora es de 100 años.'; tabla.innerHTML=''; return; }
+    var r=tasa/100, n=m*t;
+    var fin=saldo(C,r,m,n,tipo), I=fin-C;
+    var txt='Interés ganado: Bs '+f2(I)+' · Monto final: Bs '+f2(fin)+' · Plazo: '+fp(t)+(t===1?' año (':' años (')+fp(n)+' períodos de 1 '+nombres[m]+')';
+    if(tipo==='compuesto'){ txt+=' · Tasa efectiva anual: '+(Math.pow(1+r/m,m)*100-100).toLocaleString('es-BO',{maximumFractionDigits:3})+'%'; }
+    out.textContent=txt;
+
+    var nFull=Math.floor(n+1e-9), frac=n-nFull, parcial=frac>1e-9;
+    var paso=(nFull+(parcial?1:0))>60 ? Math.ceil(nFull/58) : 1;
+    var ks=[];
+    for(var k=paso;k<=nFull;k+=paso) ks.push(k);
+    if(nFull>0&&ks[ks.length-1]!==nFull) ks.push(nFull);
+    if(parcial) ks.push(n);
+    var html='<table><thead><tr><th>'+(paso>1?'Hasta el período':'Período')+' ('+nombres[m]+')</th><th>Interés del '+(paso>1?'tramo':'período')+' (Bs)</th><th>Interés acumulado (Bs)</th><th>Saldo (Bs)</th></tr></thead><tbody>';
+    var prev=C;
+    ks.forEach(function(k){
+      var s=saldo(C,r,m,k,tipo);
+      var etiqueta=(Math.abs(k-Math.round(k))<1e-9)?String(Math.round(k)):fp(k)+' (parcial)';
+      html+='<tr><td>'+etiqueta+'</td><td>'+f2(s-prev)+'</td><td>'+f2(s-C)+'</td><td>'+f2(s)+'</td></tr>';
+      prev=s;
+    });
+    html+='</tbody></table>';
+    if(paso>1) html='<p>Hay '+fp(n)+' períodos; para no pasar de 60 filas se muestran agrupados cada '+paso+' períodos.</p>'+html;
+    if(tipo==='simple') html='<p>En interés simple la tabla usa el período elegido solo para mostrar cómo se acumula el interés; el interés no se capitaliza.</p>'+html;
+    tabla.innerHTML=html;
+  }
+  ['cap','tasa','tiempo'].forEach(function(id){ $(id).addEventListener('input',calcular); });
+  ['unidad','tipo','frec'].forEach(function(id){ $(id).addEventListener('change',calcular); });
+  $('calcInt').addEventListener('click',calcular);
+  calcular();
+})();
+</script>
+
+</article>
+<aside><div class="caja"><h4>En CalcuFácil</h4><a class="rel" href="calculadora-de-porcentajes.html"><span>🧮</span><span>Calculadora de porcentajes online: X% de Y, aumentos, descuentos y variación</span></a><a class="rel" href="conversor-dolares-a-bolivianos.html"><span>💵</span><span>Conversor de dólares a bolivianos (USD a Bs) y de bolivianos a dólares</span></a><a class="rel actual" href="calculadora-de-interes-simple-y-compuesto.html"><span>📈</span><span>Calculadora de interés simple y compuesto (con tabla por período)</span></a><a class="rel" href="calculadora-de-edad.html"><span>🎂</span><span>Calculadora de edad exacta en años, meses y días</span></a><a class="rel" href="convertir-kilos-a-libras.html"><span>⚖️</span><span>Conversor de kilos a libras, libras a kilos y onzas</span></a><a class="rel" href="calculadora-de-dias-entre-fechas.html"><span>📅</span><span>Calculadora de días entre fechas y para sumar o restar días</span></a></div></aside></div>
+<section class="red"><div class="wrap">
+<h3>Más sitios útiles de la Red Experto Bolivia</h3>
+<div class="red-grid"><a href="../calculadoras/">🧮 CalcuFácil</a><a href="../aprende/">📚 Aula Clara</a><a href="../bolivia/">🇧🇴 Bolivia a Fondo</a><a href="../tecnologia/">💻 TecnoPaso</a><a href="../becas/">🎓 Ruta U</a><a href="../autos/">🚗 Motor Claro</a><a href="../hogar/">🏡 Casa Resuelta</a></div>
+<div class="pie"><span>© 2026 CalcuFácil · Red Experto Bolivia. Información general: verifica los datos importantes en las fuentes oficiales.</span>
+<span><a href="acerca.html">Acerca de</a> · <a href="privacidad.html">Privacidad</a> · <a href="contacto.html">Contacto</a></span></div>
+</div></section>
+<button class="arriba" aria-label="Volver arriba">↑</button>
+<script src="../assets/red.js"></script>
+</body></html>

@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mi panel de sitios</title>
+<meta name="robots" content="noindex,nofollow"><meta name="sitio" content="panel">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>📊</text></svg>">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0f0e1d;--card:#1a1830;--line:#2c2950;--ink:#f3f1ff;--ink2:#a9a4cf;--ok:#2ee59d;--bad:#ff5a6e}
+*{box-sizing:border-box}body{margin:0;font-family:Poppins,system-ui,sans-serif;background:radial-gradient(1200px 600px at 10% -10%,#3b1d7a 0,transparent 60%),radial-gradient(900px 500px at 110% 10%,#0b5c7a 0,transparent 55%),var(--bg);color:var(--ink);min-height:100vh}
+.wrap{max-width:1150px;margin:0 auto;padding:28px 20px 60px}
+h1{font-size:clamp(28px,4vw,42px);margin:6px 0 4px;letter-spacing:-.02em}
+.sub{color:var(--ink2);margin:0 0 26px}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:14px;margin-bottom:26px}
+.kpi{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}
+.kpi b{display:block;font-size:34px;line-height:1.1;background:linear-gradient(90deg,#ff5e3a,#ffb400,#2ee59d);-webkit-background-clip:text;background-clip:text;color:transparent}
+.kpi span{color:var(--ink2);font-size:14px}
+.box{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px;margin-bottom:22px}
+.box h2{margin:0 0 6px;font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:14px;margin-top:14px}
+.site{border-radius:16px;padding:16px;background:#221f3f;border:1px solid var(--line);position:relative;overflow:hidden;animation:in .5s ease both}
+.site:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;background:linear-gradient(90deg,var(--a),var(--b))}
+.site h3{margin:4px 0 2px;font-size:17px}.site small{color:var(--ink2)}
+.site a{color:#fff}.st{font-size:13px;font-weight:600;display:inline-flex;align-items:center;gap:6px;margin-top:8px}
+.dot{width:9px;height:9px;border-radius:50%;background:#777}.ok .dot{background:var(--ok);box-shadow:0 0 10px var(--ok)}.bad .dot{background:var(--bad)}
+.btn{display:inline-block;padding:12px 18px;border-radius:12px;background:linear-gradient(135deg,#ff5e3a,#ff2d87);color:#fff;text-decoration:none;font-weight:700;margin:8px 8px 0 0}
+.btn.alt{background:#2c2950}
+ol{color:var(--ink2);line-height:1.8}ol b{color:var(--ink)}
+iframe{width:100%;height:820px;border:0;border-radius:14px;background:#fff}
+@keyframes in{from{opacity:0;transform:translateY(14px)}}
+</style></head>
+<body>
+<script src="../assets/config.js"></script>
+<div class="wrap">
+<small style="color:var(--ink2)">Red Experto Bolivia · privado (no aparece en Google)</small>
+<h1>📊 Mi panel de sitios</h1>
+<p class="sub">Todos tus sitios en un lugar: si están en línea, cuántas páginas tienen y sus visitas.</p>
+<div class="kpis"><div class="kpi"><b id="k-sitios">–</b><span>sitios</span></div><div class="kpi"><b id="k-pag">–</b><span>páginas publicadas</span></div><div class="kpi"><b id="k-online">–</b><span>en línea ahora</span></div><div class="kpi"><b id="k-ga">–</b><span>medición de visitas</span></div></div>
+<div class="box" id="visitas"><h2>👀 Visitas</h2><div id="visitas-cuerpo"></div></div>
+<div class="box"><h2>🌐 Tus sitios</h2><div class="grid" id="lista"></div></div>
+</div>
+<script>
+(async function(){
+  const c = window.RED_CONFIG||{}, $ = id=>document.getElementById(id);
+  const data = await fetch('sitios.json',{cache:'no-store'}).then(r=>r.json());
+  const base = data.base;
+  const extras=[{nombre:'Tu portafolio',emoji:'💼',url:'../',paginas:[{}],c1:'#ff7a00',c2:'#ffd000'},{nombre:'Demo salteñería',emoji:'🥟',url:'../salteneria/',paginas:[{}],c1:'#c2410c',c2:'#facc15'},{nombre:'Demo consultorio',emoji:'🦷',url:'../consultorio/',paginas:[{}],c1:'#0891b2',c2:'#a5f3fc'}];
+  const todos = extras.concat(data.sitios.map(s=>({nombre:s.nombre,emoji:s.emoji,url:'../'+s.slug+'/',paginas:s.paginas,c1:s.c1,c2:s.c2,slug:s.slug})));
+  $('k-sitios').textContent = todos.length;
+  $('k-pag').textContent = todos.reduce((n,s)=>n+s.paginas.length+(s.slug?4:0),0);
+  $('k-ga').textContent = c.GA_ID ? 'activa' : 'pendiente';
+  let online=0;
+  $('lista').innerHTML = todos.map((s,i)=>`<div class="site" style="--a:${s.c1};--b:${s.c2};animation-delay:${i*50}ms"><div style="font-size:28px">${s.emoji}</div><h3><a href="${s.url}" target="_blank" rel="noopener">${s.nombre}</a></h3><small>${s.slug? s.paginas.length+' artículos + portada y páginas legales':'sitio de una página'}</small><div class="st" id="st${i}"><span class="dot"></span>revisando…</div></div>`).join('');
+  await Promise.all(todos.map(async (s,i)=>{const el=$('st'+i);try{const r=await fetch(s.url,{cache:'no-store'});if(!r.ok)throw 0;online++;el.className='st ok';el.innerHTML='<span class="dot"></span>en línea'}catch(e){el.className='st bad';el.innerHTML='<span class="dot"></span>no responde'}}));
+  $('k-online').textContent = online+' de '+todos.length;
+  const v=$('visitas-cuerpo');
+  if(c.LOOKER){ v.innerHTML='<iframe src="'+c.LOOKER+'" allowfullscreen loading="lazy"></iframe>'; }
+  else if(c.GA_ID){ v.innerHTML='<p>La medición está activa en todos tus sitios (ID '+c.GA_ID+'). Cada visita queda marcada con el nombre de su sitio, en el dato <b>Grupo de contenido</b>.</p><a class="btn" href="https://analytics.google.com/" target="_blank" rel="noopener">Abrir Google Analytics</a><p>En tu iPhone también puedes verlas con la app oficial <b>Google Analytics</b> (búscala en la App Store).</p><p style="color:var(--ink2)">En Analytics: Informes › Interacción › Páginas y pantallas, y cambia la primera columna a «Grupo de contenido» para ver las visitas de cada sitio.</p>'; }
+  else { v.innerHTML='<p>Todavía no se están contando las visitas. Falta conectar Google Analytics (gratis):</p><ol><li>Entra a <b>analytics.google.com</b> con tu cuenta de Google y crea una cuenta y una propiedad web.</li><li>Como URL del sitio usa <b>'+base+'</b></li><li>Copia el <b>ID de medición</b> (empieza con G-) y pásaselo a Claude.</li></ol><p style="color:var(--ink2)">Con ese ID, todos tus sitios empiezan a contar visitas a la vez y este panel te lleva a tus números.</p>'; }
+})();
+</script>
+</body></html>

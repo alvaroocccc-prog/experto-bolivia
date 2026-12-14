@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calculadora de edad exacta: años, meses y días | CalcuFácil</title>
+<meta name="description" content="Calcula tu edad exacta en años, meses y días a partir de tu fecha de nacimiento y cuántos días faltan para tu próximo cumpleaños. Gratis.">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-edad.html">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_BO">
+<meta property="og:site_name" content="CalcuFácil">
+<meta property="og:title" content="Calculadora de edad exacta: años, meses y días | CalcuFácil"><meta property="og:description" content="Calcula tu edad exacta en años, meses y días a partir de tu fecha de nacimiento y cuántos días faltan para tu próximo cumpleaños. Gratis."><meta property="og:url" content="https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-edad.html">
+<meta name="theme-color" content="#ff5e3a">
+<meta name="sitio" content="calculadoras">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🧮</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../assets/red.css">
+<style>:root{--c1:#ff5e3a;--c2:#ffb400;--c3:#ff2d87}</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Article", "headline": "Calculadora de edad exacta en años, meses y días", "description": "Calcula tu edad exacta en años, meses y días a partir de tu fecha de nacimiento y cuántos días faltan para tu próximo cumpleaños. Gratis.", "inLanguage": "es", "dateModified": "2026-12-14", "datePublished": "2026-12-14", "mainEntityOfPage": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-edad.html", "publisher": {"@type": "Organization", "name": "CalcuFácil"}}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "CalcuFácil", "item": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/"}, {"@type": "ListItem", "position": 2, "name": "Calculadora de edad exacta en años, meses y días", "item": "https://alvaroocccc-prog.github.io/experto-bolivia/calculadoras/calculadora-de-edad.html"}]}</script><script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuántos días he vivido?", "acceptedAnswer": {"@type": "Answer", "text": "La calculadora lo muestra debajo de la edad: es la cantidad de días del calendario entre tu fecha de nacimiento y la fecha elegida, contando los años bisiestos."}}, {"@type": "Question", "name": "¿Cómo sé si un año es bisiesto?", "acceptedAnswer": {"@type": "Answer", "text": "Es bisiesto si es divisible entre 4, excepto los años de siglo, que solo lo son si también se dividen entre 400. Por eso 2000 y 2024 fueron bisiestos, pero 1900 no lo fue y 2100 tampoco lo será."}}, {"@type": "Question", "name": "¿Puedo calcular la edad que tendré en una fecha futura?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Pon esa fecha en el campo “Calcular la edad al”. Es útil para saber si cumplirás una edad requerida antes de una fecha límite. Revisa siempre en la convocatoria cómo se cuenta la edad, porque cada institución define su propio criterio."}}, {"@type": "Question", "name": "¿Por qué me dice que faltan 0 días para mi cumpleaños?", "acceptedAnswer": {"@type": "Answer", "text": "Porque la fecha de cálculo coincide con tu cumpleaños. ¡Felicidades! El siguiente será dentro de un año."}}]}</script>
+</head>
+<body data-sitio="calculadoras">
+<script src="../assets/config.js"></script>
+<div id="intro" aria-hidden="true"><div class="logo"><span>🧮</span><span>CalcuFácil</span></div><div class="bar"></div></div>
+<div id="progreso"></div>
+<header class="top"><div class="wrap">
+<a class="brand" href="./"><span class="ico">🧮</span>CalcuFácil</a>
+<button class="burger" aria-label="Abrir menú" aria-expanded="false">☰</button>
+<nav class="menu"><a href="./">Inicio</a><a href="./#temas">Temas</a><a href="acerca.html">Acerca de</a><a href="contacto.html">Contacto</a></nav>
+</div></header>
+<section class="hero chico"><span class="blob b1"></span><span class="blob b2"></span><div class="wrap" style="position:relative">
+<div class="migas"><a href="./">CalcuFácil</a> › Calculadora de edad exacta: años, meses y días</div><span class="chip">🎂 5 min de lectura</span><h1>Calculadora de edad exacta en años, meses y días</h1></div></section>
+<div class="wrap layout"><article>
+<p class="meta">Actualizado: 14 de diciembre de 2026</p>
+<p class="lead">Elige tu fecha de nacimiento y la calculadora te dirá tu edad exacta en años, meses y días, cuántos días has vivido y cuántos faltan para tu próximo cumpleaños. Por defecto calcula hasta hoy, pero puedes poner otra fecha, por ejemplo la del cierre de una convocatoria que pide una edad mínima o máxima.</p>
+
+<div class="tool" id="edad">
+  <div class="tool-row"><label>Fecha de nacimiento <input type="date" id="nac" value="2008-03-15"></label> <label>Calcular la edad al <input type="date" id="ref"></label></div>
+  <button class="btn" type="button" id="calcEdad">Calcular edad</button>
+  <output class="result" id="resEdad" aria-live="polite"></output>
+</div>
+
+<div class="callout tip">Si dejas vacía la segunda fecha, se usa la fecha de hoy según el reloj de tu dispositivo.</div>
+
+<h2>Cómo se calcula la edad exacta, paso a paso</h2>
+<p>Restar años parece fácil, pero los meses tienen 28, 29, 30 o 31 días, así que no se puede dividir el total de días entre 30 ni entre 365 sin cometer errores. El método correcto es contar como en un calendario:</p>
+<ol class="steps">
+  <li><strong>Cuenta los meses completos.</strong> Avanza desde la fecha de nacimiento mes a mes, manteniendo el mismo día (el 15 de cada mes, por ejemplo), mientras no te pases de la fecha final.</li>
+  <li><strong>Convierte los meses en años.</strong> Cada 12 meses completos es un año; lo que sobra son los meses de la edad.</li>
+  <li><strong>Cuenta los días restantes.</strong> Desde el último “cumplemés” hasta la fecha final, cuenta los días reales en el calendario.</li>
+  <li><strong>Ajusta los días que no existen.</strong> Si naciste un 31 y el mes no tiene 31 días, el cumplemés cae el último día de ese mes (30, o 28/29 en febrero). Lo mismo pasa con el 29 de febrero en años no bisiestos.</li>
+</ol>
+<p>Para el próximo cumpleaños se busca la siguiente fecha con tu día y mes de nacimiento a partir de la fecha elegida, y se cuentan los días que hay hasta ella. Si la fecha elegida es justamente tu cumpleaños, faltan 0 días.</p>
+
+<h2>Ejemplos resueltos</h2>
+<div class="example"><h3>Ejemplo 1: nacido el 15 de marzo de 2008</h3>
+<p>Al 14 de diciembre de 2026: del 15/03/2008 al 15/03/2026 hay 18 años. Del 15/03/2026 al 15/11/2026 hay 8 meses más (al 15/12 todavía no se llega). Del 15/11 al 14/12 hay 29 días, porque noviembre tiene 30. Edad: <strong>18 años, 8 meses y 29 días</strong>. Su próximo cumpleaños, el 15 de marzo de 2027, está a <strong>91 días</strong> (17 que quedan de diciembre + 31 de enero + 28 de febrero + 15 de marzo).</p></div>
+
+<div class="example"><h3>Ejemplo 2: nacido el 31 de enero</h3>
+<p>Una persona nacida el 31/01/2000, al 1 de marzo de 2001, tiene 1 año y 1 mes completo: su cumplemés de febrero de 2001 se toma el 28 de febrero, porque ese mes no tuvo día 31. Del 28 de febrero al 1 de marzo hay 1 día. Resultado: <strong>1 año, 1 mes y 1 día</strong>.</p></div>
+
+<div class="example"><h3>Ejemplo 3: nacido el 29 de febrero</h3>
+<p>Quien nació el 29/02/2004 solo tiene su fecha exacta en años bisiestos (2008, 2012, 2016, 2020, 2024, 2028…). Esta calculadora considera que en los demás años cumple el <strong>28 de febrero</strong>, así que el 28/02/2025 marca 21 años, 0 meses y 0 días. Si en tu caso se usa el 1 de marzo, simplemente suma un día al conteo.</p></div>
+
+<h2>Errores comunes</h2>
+<ul>
+  <li><strong>Restar solo los años.</strong> 2026 − 2008 = 18, pero si el cumpleaños de 2026 todavía no llegó, la persona tiene 17. Siempre compara también el mes y el día.</li>
+  <li><strong>Dividir los días vividos entre 365.</strong> Cada cuatro años hay un día extra (con algunas excepciones en los años de siglo), así que esa división se desvía con el tiempo. Lo exacto es contar por calendario.</li>
+  <li><strong>Suponer que todos los meses tienen 30 días.</strong> Al calcular los días sobrantes se debe usar la longitud real del mes.</li>
+  <li><strong>Escribir la fecha en otro orden.</strong> En Bolivia se escribe día/mes/año, pero en otros países mes/día/año. El selector de fecha evita esa confusión.</li>
+</ul>
+
+<p>Si necesitas contar días entre dos fechas cualesquiera, o sumar días a una fecha, usa la <a href="calculadora-de-dias-entre-fechas.html">calculadora de días entre fechas</a>.</p>
+
+<h2>Preguntas frecuentes</h2>
+<details class="faq"><summary>¿Cuántos días he vivido?</summary><p>La calculadora lo muestra debajo de la edad: es la cantidad de días del calendario entre tu fecha de nacimiento y la fecha elegida, contando los años bisiestos.</p></details>
+<details class="faq"><summary>¿Cómo sé si un año es bisiesto?</summary><p>Es bisiesto si es divisible entre 4, excepto los años de siglo, que solo lo son si también se dividen entre 400. Por eso 2000 y 2024 fueron bisiestos, pero 1900 no lo fue y 2100 tampoco lo será.</p></details>
+<details class="faq"><summary>¿Puedo calcular la edad que tendré en una fecha futura?</summary><p>Sí. Pon esa fecha en el campo “Calcular la edad al”. Es útil para saber si cumplirás una edad requerida antes de una fecha límite. Revisa siempre en la convocatoria cómo se cuenta la edad, porque cada institución define su propio criterio.</p></details>
+<details class="faq"><summary>¿Por qué me dice que faltan 0 días para mi cumpleaños?</summary><p>Porque la fecha de cálculo coincide con tu cumpleaños. ¡Felicidades! El siguiente será dentro de un año.</p></details>
+
+<script>
+(function(){
+  function $(id){ return document.getElementById(id); }
+  function leer(v){
+    var m=/^(\d{4})-(\d{2})-(\d{2})$/.exec(String(v||''));
+    if(!m) return null;
+    var y=+m[1], mo=+m[2], d=+m[3];
+    var f=new Date(y,mo-1,d);
+    if(f.getFullYear()!==y||f.getMonth()!==mo-1||f.getDate()!==d) return null;
+    return f;
+  }
+  function iso(f){ return f.getFullYear()+'-'+String(f.getMonth()+1).padStart(2,'0')+'-'+String(f.getDate()).padStart(2,'0'); }
+  function diasMes(y,m0){ return new Date(y,m0+1,0).getDate(); }
+  function diasEntre(a,b){ return Math.round((b-a)/86400000); }
+  function sumarMeses(n,meses){
+    var tot=n.getMonth()+meses, y=n.getFullYear()+Math.floor(tot/12), m0=((tot%12)+12)%12;
+    return new Date(y,m0,Math.min(n.getDate(),diasMes(y,m0)));
+  }
+  function cumple(n,anio){ return new Date(anio,n.getMonth(),Math.min(n.getDate(),diasMes(anio,n.getMonth()))); }
+  function largo(f){ return f.toLocaleDateString('es-BO',{weekday:'long',day:'numeric',month:'long',year:'numeric'}); }
+  function pl(n,s,p){ return n.toLocaleString('es-BO')+' '+(n===1?s:p); }
+
+  if(!$('ref').value){ $('ref').value=iso(new Date()); }
+
+  function calcular(){
+    var out=$('resEdad');
+    var n=leer($('nac').value);
+    var ref=$('ref').value ? leer($('ref').value) : null;
+    if(!ref){ var h=new Date(); ref=new Date(h.getFullYear(),h.getMonth(),h.getDate()); }
+    if(!n){ out.textContent='Elige una fecha de nacimiento válida.'; return; }
+    if(n>ref){ out.textContent='La fecha de nacimiento no puede ser posterior a la fecha de cálculo.'; return; }
+    var meses=(ref.getFullYear()-n.getFullYear())*12+(ref.getMonth()-n.getMonth());
+    if(sumarMeses(n,meses)>ref) meses--;
+    var dias=diasEntre(sumarMeses(n,meses),ref);
+    var anios=Math.floor(meses/12), m=meses%12;
+    var vividos=diasEntre(n,ref);
+    var prox=cumple(n,ref.getFullYear());
+    if(prox<ref) prox=cumple(n,ref.getFullYear()+1);
+    var faltan=diasEntre(ref,prox), cumplira=prox.getFullYear()-n.getFullYear();
+    var txt='Edad: '+pl(anios,'año','años')+', '+pl(m,'mes','meses')+' y '+pl(dias,'día','días')+'. ';
+    txt+='Días vividos: '+vividos.toLocaleString('es-BO')+' (unas '+Math.floor(vividos/7).toLocaleString('es-BO')+' semanas). ';
+    if(faltan===0){ txt+='¡Hoy cumple '+pl(cumplira,'año','años')+'!'; }
+    else { txt+='Próximo cumpleaños: '+largo(prox)+' (cumplirá '+pl(cumplira,'año','años')+'); '+(faltan===1?'falta ':'faltan ')+pl(faltan,'día','días')+'.'; }
+    out.textContent=txt;
+  }
+  $('nac').addEventListener('input',calcular);
+  $('ref').addEventListener('input',calcular);
+  $('nac').addEventListener('change',calcular);
+  $('ref').addEventListener('change',calcular);
+  $('calcEdad').addEventListener('click',calcular);
+  calcular();
+})();
+</script>
+
+</article>
+<aside><div class="caja"><h4>En CalcuFácil</h4><a class="rel" href="calculadora-de-porcentajes.html"><span>🧮</span><span>Calculadora de porcentajes online: X% de Y, aumentos, descuentos y variación</span></a><a class="rel" href="conversor-dolares-a-bolivianos.html"><span>💵</span><span>Conversor de dólares a bolivianos (USD a Bs) y de bolivianos a dólares</span></a><a class="rel" href="calculadora-de-interes-simple-y-compuesto.html"><span>📈</span><span>Calculadora de interés simple y compuesto (con tabla por período)</span></a><a class="rel actual" href="calculadora-de-edad.html"><span>🎂</span><span>Calculadora de edad exacta en años, meses y días</span></a><a class="rel" href="convertir-kilos-a-libras.html"><span>⚖️</span><span>Conversor de kilos a libras, libras a kilos y onzas</span></a><a class="rel" href="calculadora-de-dias-entre-fechas.html"><span>📅</span><span>Calculadora de días entre fechas y para sumar o restar días</span></a></div></aside></div>
+<section class="red"><div class="wrap">
+<h3>Más sitios útiles de la Red Experto Bolivia</h3>
+<div class="red-grid"><a href="../calculadoras/">🧮 CalcuFácil</a><a href="../aprende/">📚 Aula Clara</a><a href="../bolivia/">🇧🇴 Bolivia a Fondo</a><a href="../tecnologia/">💻 TecnoPaso</a><a href="../becas/">🎓 Ruta U</a><a href="../autos/">🚗 Motor Claro</a><a href="../hogar/">🏡 Casa Resuelta</a></div>
+<div class="pie"><span>© 2026 CalcuFácil · Red Experto Bolivia. Información general: verifica los datos importantes en las fuentes oficiales.</span>
+<span><a href="acerca.html">Acerca de</a> · <a href="privacidad.html">Privacidad</a> · <a href="contacto.html">Contacto</a></span></div>
+</div></section>
+<button class="arriba" aria-label="Volver arriba">↑</button>
+<script src="../assets/red.js"></script>
+</body></html>

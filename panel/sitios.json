@@ -1,0 +1,279 @@
+{
+ "base": "https://alvaroocccc-prog.github.io/experto-bolivia/",
+ "actualizado": "2026-12-14",
+ "sitios": [
+  {
+   "slug": "calculadoras",
+   "nombre": "CalcuFácil",
+   "emoji": "🧮",
+   "c1": "#ff5e3a",
+   "c2": "#ffb400",
+   "paginas": [
+    {
+     "slug": "calculadora-de-porcentajes",
+     "titulo": "Calculadora de porcentajes online: X% de Y, aumentos, descuentos y variación",
+     "emoji": "🧮"
+    },
+    {
+     "slug": "conversor-dolares-a-bolivianos",
+     "titulo": "Conversor de dólares a bolivianos (USD a Bs) y de bolivianos a dólares",
+     "emoji": "💵"
+    },
+    {
+     "slug": "calculadora-de-interes-simple-y-compuesto",
+     "titulo": "Calculadora de interés simple y compuesto (con tabla por período)",
+     "emoji": "📈"
+    },
+    {
+     "slug": "calculadora-de-edad",
+     "titulo": "Calculadora de edad exacta en años, meses y días",
+     "emoji": "🎂"
+    },
+    {
+     "slug": "convertir-kilos-a-libras",
+     "titulo": "Conversor de kilos a libras, libras a kilos y onzas",
+     "emoji": "⚖️"
+    },
+    {
+     "slug": "calculadora-de-dias-entre-fechas",
+     "titulo": "Calculadora de días entre fechas y para sumar o restar días",
+     "emoji": "📅"
+    }
+   ]
+  },
+  {
+   "slug": "aprende",
+   "nombre": "Aula Clara",
+   "emoji": "📚",
+   "c1": "#6c2bff",
+   "c2": "#00c2ff",
+   "paginas": [
+    {
+     "slug": "como-resolver-ecuaciones-de-primer-grado",
+     "titulo": "Cómo resolver ecuaciones de primer grado (con paréntesis y fracciones)",
+     "emoji": "➗"
+    },
+    {
+     "slug": "formula-general-ecuacion-de-segundo-grado",
+     "titulo": "Fórmula general de la ecuación de segundo grado: discriminante y ejemplos",
+     "emoji": "📐"
+    },
+    {
+     "slug": "regla-de-tres-simple-directa-e-inversa",
+     "titulo": "Regla de tres simple directa e inversa: explicación, ejemplos y calculadora",
+     "emoji": "🔢"
+    },
+    {
+     "slug": "reglas-de-acentuacion",
+     "titulo": "Reglas de acentuación en español: agudas, graves, esdrújulas, tilde diacrítica e hiatos",
+     "emoji": "✍️"
+    },
+    {
+     "slug": "verbos-irregulares-en-ingles",
+     "titulo": "Verbos irregulares en inglés: tabla con pasado, participio y significado",
+     "emoji": "🇬🇧"
+    },
+    {
+     "slug": "presente-simple-vs-presente-continuo",
+     "titulo": "Presente simple vs presente continuo en inglés: cuándo usar cada uno",
+     "emoji": "⏱️"
+    }
+   ]
+  },
+  {
+   "slug": "bolivia",
+   "nombre": "Bolivia a Fondo",
+   "emoji": "🇧🇴",
+   "c1": "#e3262f",
+   "c2": "#f7c600",
+   "paginas": [
+    {
+     "slug": "que-hacer-en-sucre",
+     "titulo": "Qué hacer en Sucre: lugares imprescindibles y consejos prácticos",
+     "emoji": "🏛️"
+    },
+    {
+     "slug": "lugares-turisticos-santa-cruz",
+     "titulo": "Lugares turísticos de Santa Cruz: la ciudad y sus alrededores",
+     "emoji": "🌴"
+    },
+    {
+     "slug": "guia-de-potosi",
+     "titulo": "Guía de Potosí: Cerro Rico, Casa Nacional de Moneda y alrededores",
+     "emoji": "⛏️"
+    },
+    {
+     "slug": "salar-de-uyuni-guia",
+     "titulo": "Salar de Uyuni: cuándo ir, cómo llegar, tours y mal de altura",
+     "emoji": "🧂"
+    },
+    {
+     "slug": "que-hacer-en-la-paz-y-el-alto",
+     "titulo": "Qué hacer en La Paz y El Alto: teleférico, museos, mercados y montaña",
+     "emoji": "🚡"
+    },
+    {
+     "slug": "universidades-publicas-de-bolivia",
+     "titulo": "Universidades públicas de Bolivia: lista por departamento y cómo informarte de la admisión",
+     "emoji": "🎓"
+    }
+   ]
+  },
+  {
+   "slug": "tecnologia",
+   "nombre": "TecnoPaso",
+   "emoji": "💻",
+   "c1": "#0066ff",
+   "c2": "#00e0c6",
+   "paginas": [
+    {
+     "slug": "como-liberar-espacio-en-windows",
+     "titulo": "Cómo liberar espacio en Windows 11 y Windows 10 sin borrar nada importante",
+     "emoji": "🧹"
+    },
+    {
+     "slug": "convertir-pdf-a-word-gratis",
+     "titulo": "Cómo convertir un PDF a Word gratis (y sin arriesgar tus datos)",
+     "emoji": "📄"
+    },
+    {
+     "slug": "como-hacer-captura-de-pantalla-en-windows",
+     "titulo": "Cómo hacer una captura de pantalla en Windows (todas las formas)",
+     "emoji": "📸"
+    },
+    {
+     "slug": "liberar-almacenamiento-en-iphone",
+     "titulo": "Cómo liberar almacenamiento en el iPhone sin perder tus fotos ni chats",
+     "emoji": "📱"
+    },
+    {
+     "slug": "como-grabar-la-pantalla-del-iphone",
+     "titulo": "Cómo grabar la pantalla del iPhone (con audio del micrófono)",
+     "emoji": "🎥"
+    },
+    {
+     "slug": "inteligencia-artificial-para-principiantes",
+     "titulo": "Inteligencia artificial para principiantes: cómo usar un asistente de IA con criterio",
+     "emoji": "🤖"
+    }
+   ]
+  },
+  {
+   "slug": "becas",
+   "nombre": "Ruta U",
+   "emoji": "🎓",
+   "c1": "#ff2f6d",
+   "c2": "#ffa62b",
+   "paginas": [
+    {
+     "slug": "como-buscar-becas-en-el-extranjero",
+     "titulo": "Cómo buscar becas para estudiar en el extranjero (sin caer en estafas)",
+     "emoji": "🔎"
+    },
+    {
+     "slug": "becas-para-estudiar-en-espana",
+     "titulo": "Becas para estudiar en España siendo boliviano o latinoamericano",
+     "emoji": "🇪🇸"
+    },
+    {
+     "slug": "becas-de-posgrado-para-bolivianos",
+     "titulo": "Becas de posgrado para bolivianos: programas oficiales verificados",
+     "emoji": "🎓"
+    },
+    {
+     "slug": "carta-de-motivacion-para-beca",
+     "titulo": "Cómo escribir una carta de motivación para una beca",
+     "emoji": "✍️"
+    },
+    {
+     "slug": "examenes-de-ingles-toefl-ielts-duolingo",
+     "titulo": "Exámenes de inglés para becas y universidades: TOEFL, IELTS, Duolingo y Cambridge",
+     "emoji": "🗣️"
+    },
+    {
+     "slug": "como-elegir-carrera-universitaria",
+     "titulo": "Cómo elegir carrera universitaria sin equivocarte (o equivocándote menos)",
+     "emoji": "🧭"
+    }
+   ]
+  },
+  {
+   "slug": "autos",
+   "nombre": "Motor Claro",
+   "emoji": "🚗",
+   "c1": "#ff3b30",
+   "c2": "#ff9500",
+   "paginas": [
+    {
+     "slug": "luces-del-tablero-significado",
+     "titulo": "Luces del tablero del auto: qué significa cada testigo y qué hacer",
+     "emoji": "🚨"
+    },
+    {
+     "slug": "suv-o-sedan-cual-conviene",
+     "titulo": "SUV o sedán: diferencias reales y cómo decidir cuál te conviene",
+     "emoji": "🚙"
+    },
+    {
+     "slug": "cada-cuanto-cambiar-el-aceite-del-motor",
+     "titulo": "Cada cuánto cambiar el aceite del motor (y cómo revisar el nivel)",
+     "emoji": "🛢️"
+    },
+    {
+     "slug": "presion-de-llantas-correcta",
+     "titulo": "Presión de llantas correcta: dónde encontrarla, cómo medirla y conversor PSI ↔ bar ↔ kPa",
+     "emoji": "🛞"
+    },
+    {
+     "slug": "checklist-comprar-auto-usado-bolivia",
+     "titulo": "Checklist para comprar un auto usado en Bolivia (con lista interactiva)",
+     "emoji": "✅"
+    },
+    {
+     "slug": "como-revisar-niveles-del-auto",
+     "titulo": "Cómo revisar los niveles del auto: aceite, refrigerante, frenos y más",
+     "emoji": "🔧"
+    }
+   ]
+  },
+  {
+   "slug": "hogar",
+   "nombre": "Casa Resuelta",
+   "emoji": "🏡",
+   "c1": "#00b37e",
+   "c2": "#ffcc00",
+   "paginas": [
+    {
+     "slug": "como-quitar-la-humedad-de-una-pared",
+     "titulo": "Cómo quitar la humedad de una pared (y evitar que vuelva)",
+     "emoji": "🧱"
+    },
+    {
+     "slug": "como-limpiar-la-lavadora",
+     "titulo": "Cómo limpiar la lavadora de carga superior y frontal, paso a paso",
+     "emoji": "🧺"
+    },
+    {
+     "slug": "como-organizar-el-closet",
+     "titulo": "Cómo organizar el clóset y aprovechar espacios pequeños",
+     "emoji": "👕"
+    },
+    {
+     "slug": "como-destapar-un-lavamanos",
+     "titulo": "Cómo destapar un lavamanos o desagüe paso a paso",
+     "emoji": "🚰"
+    },
+    {
+     "slug": "como-ahorrar-electricidad-en-casa",
+     "titulo": "Cómo ahorrar electricidad en casa y calcular cuánto gasta cada aparato",
+     "emoji": "💡"
+    },
+    {
+     "slug": "como-limpiar-el-refrigerador",
+     "titulo": "Cómo limpiar el refrigerador y quitar los malos olores",
+     "emoji": "🧊"
+    }
+   ]
+  }
+ ]
+}
