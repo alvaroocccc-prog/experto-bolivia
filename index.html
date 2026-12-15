@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Álvaro Callahuara · Páginas web para negocios en Bolivia</title>
-<meta name="description" content="Páginas web para negocios de Sucre y Santa Cruz: rápidas, con pedidos por WhatsApp y listas desde 5 días. Desde Bs 500.">
+<meta name="description" content="Páginas web para negocios de Sucre y Santa Cruz: rápidas, con pedidos por WhatsApp y listas desde 5 días. Precio normal desde Bs 1.000, Bs 500 en la promo de lanzamiento.">
 <meta name="theme-color" content="#f3f0e8">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -153,6 +153,20 @@ section.pad{padding:110px 0}
 .plan .first{font-family:var(--hand);color:var(--blue);font-size:1.25rem;line-height:1;display:block;margin-bottom:6px}
 .card .from s{color:var(--mute);font-size:.9rem;margin-left:4px}
 .card .first{font-family:var(--hand);color:var(--blue);font-size:1.2rem;display:block;text-align:right;margin-top:4px}
+.plan .amt s{font-family:var(--serif);font-size:1.5rem;color:var(--mute);margin-left:6px}
+.card .from s{color:var(--mute);font-size:1rem;margin-right:6px}
+#launch{position:fixed;inset:0;z-index:90;display:none;align-items:center;justify-content:center;padding:20px;background:rgba(20,20,20,.45)}
+#launch.show{display:flex}
+#launch .lc{background:#ffe27a;max-width:420px;width:100%;padding:26px 24px 20px;transform:rotate(-1deg);box-shadow:0 30px 50px -20px rgba(0,0,0,.5);position:relative;animation:pop .45s cubic-bezier(.2,.9,.3,1.3)}
+#launch .lc::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:rgba(255,255,255,.7);transform:rotate(3deg)}
+#launch .hand{font-family:var(--hand);color:var(--blue);font-size:1.6rem;line-height:1}
+#launch h3{font-family:var(--serif);font-weight:400;font-size:2.6rem;line-height:1;margin:8px 0 10px}
+#launch h3 b{color:var(--blue);font-weight:400}
+#launch p{font-size:.98rem}
+#launch .cupos{display:inline-block;margin-top:12px;font-weight:700;font-size:.92rem;border:1.5px dashed var(--ink);padding:6px 10px}
+#launch .row{display:flex;gap:10px;margin-top:18px;flex-wrap:wrap}
+#launch .x{position:absolute;top:8px;right:10px;background:none;border:0;font-size:1.5rem;cursor:pointer;color:var(--ink);line-height:1}
+@keyframes pop{from{opacity:0;transform:rotate(-1deg) scale(.85)}to{opacity:1;transform:rotate(-1deg) scale(1)}}
 .receipt small{display:block;font-size:.74rem;color:var(--mute);margin-top:12px}
 .receipt .btn{width:100%;justify-content:center;margin-top:18px;font-family:var(--sans)}
 
@@ -227,6 +241,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <div id="intro" aria-hidden="true"><div><div class="sig">Álvaro</div><small>Páginas web</small></div></div>
 
+<div id="launch" role="dialog" aria-modal="true" aria-labelledby="lT"><div class="lc">
+  <button type="button" class="x" aria-label="Cerrar">&times;</button>
+  <span class="hand">Promoción de lanzamiento</span>
+  <h3 id="lT">Tu página a <b>mitad de precio.</b></h3>
+  <p>Para mis 10 primeros clientes: subes el video de tu página a TikTok y a tus redes, me compartes, y pagas desde <b>Bs 500</b> en vez de Bs 1.000.</p>
+  <span class="cupos cuposTxt">Quedan 10 de 10 lugares.</span>
+  <div class="row"><a class="btn blue" href="#precios" id="lGo">Ver precios</a><button type="button" class="btn" id="lNo">Ahora no</button></div>
+</div></div>
+
 <nav id="nav"><div class="wrap">
   <a href="#inicio" class="brand">Álvaro Callahuara<span>páginas web</span></a>
   <ul>
@@ -258,8 +281,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <li>Tus fotos, precios y horario</li>
         <li>Tú la apruebas antes de publicarla</li>
       </ul>
-      <div class="from"><span>tu página desde</span><b>Bs 500</b></div>
-      <span class="first">40% menos si me haces publicidad</span>
+      <div class="from"><span>tu página desde</span><span><s>Bs 1.000</s><b>Bs 500</b></span></div>
+      <span class="first">50% para mis 10 primeros clientes</span>
     </aside>
   </div>
 </header>
@@ -300,15 +323,14 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
       <p>Pagas la mitad para empezar y te mando videos de cómo va quedando. Si al final no te gusta, te devuelvo tu dinero. Si te gusta, pagas la otra mitad.</p>
     </div>
     <div class="promo rv">
-      <span class="hand">Promociones, por ahora</span>
-      <div class="pr"><b class="pc">40%</b><p><strong>Si me haces publicidad.</strong> Subes el video de tu página a TikTok y a todas tus redes, y te descuento el 40%.</p></div>
-      <div class="pr"><b class="pc">50%</b><p><strong>Para el primero.</strong> La primera persona que complete todo y me comparta tiene 50% en vez de 40%, por ser la primera.</p></div>
+      <span class="hand">Promoción de lanzamiento</span>
+      <div class="pr"><b class="pc">50%</b><p><strong>Para mis 10 primeros clientes.</strong> Subes el video de tu página a TikTok y a todas tus redes y me compartes. A cambio, pagas la mitad del precio normal. <span class="cuposTxt">Quedan 10 de 10 lugares.</span></p></div>
       <div class="pr"><b class="pc">20%</b><p><strong>En el mantenimiento mensual.</strong> Mientras sigas con el mantenimiento y con el video publicado en TikTok y tus redes, pagas 20% menos cada mes.</p></div>
       <p class="nb">Si pides algo bastante complicado, el precio sube, pero el descuento se mantiene.</p>
     </div>
     <div class="plans rv" id="plans"></div>
     <div class="extras">
-      <div class="ex rv"><div><h4>Mantenimiento mensual</h4><p>Cambio precios, fotos y horarios, renuevo tu dominio a tiempo y reviso que todo funcione. Con la promo de publicidad, desde Bs 80/mes.</p></div><b><small>desde </small>Bs 100<small>/mes</small></b></div>
+      <div class="ex rv"><div><h4>Mantenimiento mensual</h4><p>Cambio precios, fotos y horarios, renuevo tu dominio a tiempo y reviso que todo funcione. Con la promo, mientras el video siga publicado, desde Bs 80/mes.</p></div><b><small>desde </small>Bs 100<small>/mes</small></b></div>
       <div class="ex rv"><div><h4>Dominio .com.bo</h4><p>La dirección de tu página, a tu nombre. Se paga una vez al año en NIC Bolivia.</p></div><b>Bs 280<small>/año</small></b></div>
     </div>
 
@@ -318,7 +340,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <h3 style="margin-top:12px">Arma tu cotización y mándamela.</h3>
         <div class="fld"><label>Paquete</label><div class="chips" id="qPlan"></div></div>
         <div class="fld"><label>Tu rubro</label><div class="chips" id="qRub"></div></div>
-        <div class="fld"><label class="toggle"><input type="checkbox" id="qPub" checked> Te hago publicidad: subo el video a TikTok y a mis redes</label></div>
+        <div class="fld"><label class="toggle"><input type="checkbox" id="qPub" checked> Quiero la promo de lanzamiento: subo el video a TikTok y a mis redes y te comparto</label></div>
         <div class="fld"><label class="toggle"><input type="checkbox" id="qMant"> Quiero mantenimiento mensual</label></div>
         <div class="fld"><label for="qName">Nombre de tu negocio</label><input type="text" id="qName" placeholder="Ej.: Repostería La Dulce"></div>
       </div>
@@ -328,9 +350,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
         <div class="line"><span id="rPlan">Elige un paquete</span><span id="rPlanP">Bs 0</span></div>
         <div class="line"><span>Entrega</span><span id="rTime">-</span></div>
         <div class="line"><span>Mantenimiento</span><span id="rMant">No</span></div>
-        <div class="line dsc" id="rDscL"><span>Publicidad (40 %)</span><span id="rDsc">- Bs 0</span></div>
+        <div class="line dsc" id="rDscL"><span>Promo lanzamiento (50 %)</span><span id="rDsc">- Bs 0</span></div>
         <div class="big"><span>Total</span><b id="rAd">Bs 0</b></div>
-        <small>Pagas la mitad (<span id="rHalf">Bs 0</span>) para empezar y te mando videos de cómo va quedando. Si al final no te gusta, te devuelvo tu dinero. Al primero que complete todo le hago 50%. Si pides algo complicado, el precio sube, pero el descuento se mantiene.</small>
+        <small>Pagas la mitad (<span id="rHalf">Bs 0</span>) para empezar y te mando videos de cómo va quedando. Si al final no te gusta, te devuelvo tu dinero. Si pides algo complicado, el precio sube, pero el descuento se mantiene.</small>
         <a class="btn blue off" id="rSend" href="#" target="_blank" rel="noopener">Enviar por WhatsApp</a>
       </div>
     </div>
@@ -380,7 +402,16 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     var intro=document.getElementById('intro'); intro.classList.add('go'); document.body.classList.remove('locked');
     setTimeout(function(){ document.body.classList.add('ready'); },200);
     setTimeout(function(){ intro.style.display='none'; },900);
+    setTimeout(showLaunch, reduce ? 300 : 1400);
   }, reduce ? 0 : 1550);
+
+  /* Promo de lanzamiento: cambia CUPOS cuando alguien tome un lugar */
+  var CUPOS=10, lw=document.getElementById('launch');
+  document.querySelectorAll('.cuposTxt').forEach(function(e){ e.textContent = CUPOS>0 ? 'Quedan '+CUPOS+' de 10 lugares.' : 'Los 10 lugares ya se tomaron.'; });
+  function showLaunch(){ try{ if(sessionStorage.getItem('promoVista')) return; sessionStorage.setItem('promoVista','1'); }catch(e){} if(CUPOS>0) lw.classList.add('show'); }
+  function hideLaunch(){ lw.classList.remove('show'); }
+  lw.addEventListener('click',function(e){ if(e.target===lw||e.target.closest('.x')||e.target.id==='lNo'||e.target.id==='lGo') hideLaunch(); });
+  addEventListener('keydown',function(e){ if(e.key==='Escape') hideLaunch(); });
 
   /* Vistas previas escaladas */
   function fit(){ document.querySelectorAll('.case .screen').forEach(function(s){ var f=s.querySelector('iframe'); f.style.transform='scale('+(s.clientWidth/1280)+')'; }); }
@@ -388,11 +419,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
   /* Paquetes */
   var plans=[
-    {id:'presencia',n:'Presencia',f:'Para negocios que hoy solo tienen Facebook',p:500,t:'Lista en 5 días',
+    {id:'presencia',n:'Presencia',f:'Para negocios que hoy solo tienen Facebook',p:1000,t:'Lista en 5 días',
       it:['Una página que se ve bien en el celular','Botón de WhatsApp con mensaje listo','Ubicación con Google Maps','Horario, fotos y servicios','Te ayudo con tu perfil de negocio en Google','1 ronda de cambios']},
-    {id:'negocio',n:'Negocio',f:'Consultorios, hostales, talleres, estudios',p:1500,t:'Lista en 10 días',star:true,
+    {id:'negocio',n:'Negocio',f:'Consultorios, hostales, talleres, estudios',p:1200,t:'Lista en 10 días',star:true,
       it:['Todo lo del paquete Presencia','De 3 a 5 secciones: servicios, galería, nosotros, contacto','Entrada animada con tu marca','Preguntas frecuentes','Dominio .com.bo del primer año incluido','2 rondas de cambios']},
-    {id:'catalogo',n:'Catálogo',f:'Tiendas, reposterías, ferreterías, ropa',p:2500,t:'Lista en 15 días',
+    {id:'catalogo',n:'Catálogo',f:'Tiendas, reposterías, ferreterías, ropa',p:2000,t:'Lista en 15 días',
       it:['Todo lo del paquete Negocio','Catálogo de hasta 50 productos con foto y precio','El cliente arma su pedido y te llega por WhatsApp','Tu QR de pago visible en la página']}
   ];
   function fmt(n){ n=Math.round(n); return n.toLocaleString('es-BO').replace(/,/g,'.'); }
@@ -400,11 +431,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   plans.forEach(function(p){
     var el=document.createElement('div'); el.className='plan';
     el.setAttribute('role','button'); el.tabIndex=0;
-    el.innerHTML=(p.star?'<span class="badge"><svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M26 3C17 4 9 9 5 19"/><path d="M2 13l3 7 7-3"/></svg>el que más piden</span>':'')+'<h3>'+p.n+'</h3><p class="for">'+p.f+'</p><span class="was">desde</span><div class="amt"><small>Bs</small><b>'+fmt(p.p)+'</b></div><span class="first">Bs '+fmt(p.p*.6)+' si me haces publicidad</span><span class="time">'+p.t+'</span><ul>'+p.it.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><span class="pick">Elegir '+p.n+'</span>';
+    el.innerHTML=(p.star?'<span class="badge"><svg viewBox="0 0 28 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M26 3C17 4 9 9 5 19"/><path d="M2 13l3 7 7-3"/></svg>el que más piden</span>':'')+'<h3>'+p.n+'</h3><p class="for">'+p.f+'</p><span class="was">desde</span><div class="amt"><small>Bs</small><b>'+fmt(p.p/2)+'</b><s>Bs '+fmt(p.p)+'</s></div><span class="first">50% para mis 10 primeros clientes</span><span class="time">'+p.t+'</span><ul>'+p.it.map(function(x){return '<li>'+x+'</li>'}).join('')+'</ul><span class="pick">Elegir '+p.n+'</span>';
     function choose(){ sel=p.id; paint(); document.getElementById('cotizar').scrollIntoView({behavior:reduce?'auto':'smooth',block:'start'}); }
     el.addEventListener('click',choose); el.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){e.preventDefault();choose();} });
     box.appendChild(el); p.el=el;
-    var b=document.createElement('button'); b.type='button'; b.textContent=p.n+' · Bs '+fmt(p.p); b.onclick=function(){ sel=p.id; paint(); }; qPlan.appendChild(b); p.chip=b;
+    var b=document.createElement('button'); b.type='button'; b.textContent=p.n+' · Bs '+fmt(p.p/2)+' en promo'; b.onclick=function(){ sel=p.id; paint(); }; qPlan.appendChild(b); p.chip=b;
   });
   var qRub=document.getElementById('qRub');
   ['Comida','Salud','Tienda','Ropa','Taller','Hospedaje','Otro'].forEach(function(r){ var b=document.createElement('button'); b.type='button'; b.textContent=r; b.onclick=function(){ rub=r; paint(); }; qRub.appendChild(b); });
@@ -417,17 +448,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     document.getElementById('rPlan').textContent = p ? 'Paquete '+p.n : 'Elige un paquete';
     document.getElementById('rPlanP').textContent = 'Bs '+fmt(p?p.p:0);
     document.getElementById('rTime').textContent = p ? p.t.replace('Lista en ','') : '-';
-    var pub=qP.checked, base=p?p.p:0, tot=pub?base*.6:base;
+    var pub=qP.checked, base=p?p.p:0, tot=pub?base*.5:base;
     document.getElementById('rMant').textContent = qM.checked ? (pub ? 'desde Bs 80/mes (20 % menos)' : 'desde Bs 100/mes') : 'No';
     document.getElementById('rDscL').classList.toggle('hide',!pub);
-    document.getElementById('rDsc').textContent = '- Bs '+fmt(base*.4);
+    document.getElementById('rDsc').textContent = '- Bs '+fmt(base*.5);
     document.getElementById('rAd').textContent = 'Bs '+fmt(tot);
     document.getElementById('rHalf').textContent = 'Bs '+fmt(tot/2);
     var send=document.getElementById('rSend');
     send.classList.toggle('off',!p);
     if(p){
       var name=qN.value.trim();
-      var msg='Hola Álvaro, quiero una página web para mi negocio.\nPaquete: '+p.n+' (desde Bs '+fmt(p.p)+')'+(pub?'\nTe haré publicidad: subiré el video a TikTok y a mis redes (40% de descuento: Bs '+fmt(tot)+')':'')+(rub?'\nRubro: '+rub:'')+(name?'\nNegocio: '+name:'')+(qM.checked?'\nTambién me interesa el mantenimiento mensual'+(pub?' (con 20% de descuento).':'.'):'');
+      var msg='Hola Álvaro, quiero una página web para mi negocio.\nPaquete: '+p.n+' (precio normal Bs '+fmt(p.p)+')'+(pub?'\nQuiero la promo de lanzamiento: subiré el video a TikTok y a mis redes y te compartiré (50%: Bs '+fmt(tot)+')':'')+(rub?'\nRubro: '+rub:'')+(name?'\nNegocio: '+name:'')+(qM.checked?'\nTambién me interesa el mantenimiento mensual'+(pub?' (con 20% de descuento).':'.'):'');
       send.href='https://wa.me/'+WA+'?text='+encodeURIComponent(msg);
     } else send.href='#';
   }
@@ -438,7 +469,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     ['¿Qué necesito darte para empezar?','El nombre de tu negocio, tu logo si lo tienes, fotos de tus productos o de tu local, tus precios, tu horario y tu dirección. Si no tienes buenas fotos, te digo cómo sacarlas con tu celular.'],
     ['¿La página y el dominio son míos?','Sí. El dominio se registra a tu nombre y, cuando terminas de pagar, la página y sus archivos son tuyos.'],
     ['¿Cómo pago?','Por QR de cualquier banco o por transferencia, en bolivianos. La mitad para empezar. Te mando videos de cómo va quedando y, si al final no te gusta, te devuelvo tu dinero. Si te gusta, pagas la otra mitad.'],
-    ['¿Y si quiero algo más complicado?','Se puede. Si lo que pides es bastante complicado, el precio sube, pero el descuento por publicidad se mantiene.'],
+    ['¿Y si quiero algo más complicado?','Se puede. Si lo que pides es bastante complicado, el precio sube, pero el descuento de la promo se mantiene.'],
     ['¿Y si después quiero cambiar precios o fotos?','Puedes tomar el mantenimiento mensual y yo hago esos cambios, o pedirme cambios sueltos cuando los necesites.'],
     ['¿Atiendes fuera de Sucre?','Sí. Trabajo con negocios de Sucre y Santa Cruz, y con cualquier ciudad de Bolivia por WhatsApp o videollamada.']
   ];
